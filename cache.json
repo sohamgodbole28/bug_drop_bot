@@ -5669,7 +5669,7 @@
         "url": "https://hackerone.com/brave",
         "posted_at": "2016-10-11T20:37:03.644Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: paused"
+        "metrics": "State: open"
     },
     "h1_braze_inc": {
         "platform": "HackerOne",
@@ -6765,7 +6765,7 @@
         "url": "https://hackerone.com/fifth_third_bank_vdp",
         "posted_at": "2022-09-20T14:48:14.316Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: paused"
+        "metrics": "State: open"
     },
     "h1_figma": {
         "platform": "HackerOne",
@@ -11206,5 +11206,13 @@
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
         "metrics": "In-Scope Assets: 1"
+    },
+    "yeswehack_https://yeswehack.com/programs/komoju-public-bug-bounty-program": {
+        "platform": "YesWeHack",
+        "name": "komoju-public-bug-bounty-program",
+        "url": "https://yeswehack.com/programs/komoju-public-bug-bounty-program",
+        "posted_at": "N/A",
+        "bounty_info": "💰 BBP (Paid Bounty)",
+        "metrics": "In-Scope Assets: 3"
     }
 }
