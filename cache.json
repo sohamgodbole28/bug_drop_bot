@@ -1709,7 +1709,7 @@
         "url": "https://bugcrowd.com/engagements/cpsc-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 18"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/craftcoders": {
         "platform": "Bugcrowd",
@@ -2213,7 +2213,7 @@
         "url": "https://bugcrowd.com/engagements/frtib-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 7"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/ftc-vdp": {
         "platform": "Bugcrowd",
@@ -2309,7 +2309,7 @@
         "url": "https://bugcrowd.com/engagements/gsa-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 83"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/gusto-vdp": {
         "platform": "Bugcrowd",
@@ -3133,7 +3133,7 @@
         "url": "https://bugcrowd.com/engagements/ncua-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 2"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/nemetschek": {
         "platform": "Bugcrowd",
@@ -4509,7 +4509,7 @@
         "url": "https://bugcrowd.com/engagements/udall-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 2"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/ultabeauty-vdp": {
         "platform": "Bugcrowd",
@@ -5021,7 +5021,7 @@
         "url": "https://hackerone.com/abercrombie_fitch_bbp",
         "posted_at": "2022-08-08T21:13:15.370Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: paused"
+        "metrics": "State: open"
     },
     "h1_abn_amro_vdp": {
         "platform": "HackerOne",
@@ -6181,7 +6181,7 @@
         "url": "https://yeswehack.com/programs/decathlon",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 18"
+        "metrics": "In-Scope Assets: 4"
     },
     "h1_defectdojo": {
         "platform": "HackerOne",
@@ -11214,5 +11214,29 @@
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
         "metrics": "In-Scope Assets: 3"
+    },
+    "bugcrowd_https://bugcrowd.com/engagements/hackme-qa": {
+        "platform": "Bugcrowd",
+        "name": "hackme-QA",
+        "url": "https://bugcrowd.com/engagements/hackme-QA",
+        "posted_at": "N/A",
+        "bounty_info": "📋 VDP (Points Only)",
+        "metrics": "In-Scope Assets: 4"
+    },
+    "h1_corporatetools": {
+        "platform": "HackerOne",
+        "name": "Corporate Tools",
+        "url": "https://hackerone.com/corporatetools",
+        "posted_at": "2021-12-30T16:01:37.659Z",
+        "bounty_info": "💰 BBP (Paid Bounty)",
+        "metrics": "State: open"
+    },
+    "h1_anthropic-model-safety": {
+        "platform": "HackerOne",
+        "name": "Anthropic Model Safety",
+        "url": "https://hackerone.com/anthropic-model-safety",
+        "posted_at": "2026-06-17T20:32:55.197Z",
+        "bounty_info": "📋 VDP (Points Only)",
+        "metrics": "State: open"
     }
 }
