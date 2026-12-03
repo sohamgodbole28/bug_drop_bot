@@ -285,7 +285,7 @@
         "url": "https://hackerone.com/algolia",
         "posted_at": "2015-08-19T09:31:48.615Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_informatica": {
         "platform": "HackerOne",
@@ -1701,7 +1701,7 @@
         "url": "https://bugcrowd.com/engagements/costar-vdp-pro",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 63"
+        "metrics": "In-Scope Assets: 78"
     },
     "bugcrowd_https://bugcrowd.com/engagements/cpsc-vdp": {
         "platform": "Bugcrowd",
@@ -1917,7 +1917,7 @@
         "url": "https://bugcrowd.com/engagements/domain-vdp-pro",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 15"
+        "metrics": "In-Scope Assets: 12"
     },
     "bugcrowd_https://bugcrowd.com/engagements/dutch-beginners-market": {
         "platform": "Bugcrowd",
@@ -2509,7 +2509,7 @@
         "url": "https://bugcrowd.com/engagements/internetbrands-public",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 17"
+        "metrics": "In-Scope Assets: 24"
     },
     "bugcrowd_https://bugcrowd.com/engagements/interwell-health-vdp-pro": {
         "platform": "Bugcrowd",
@@ -7453,7 +7453,7 @@
         "url": "https://hackerone.com/klarna",
         "posted_at": "2024-05-13T13:05:30.131Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: paused"
+        "metrics": "State: open"
     },
     "h1_koho": {
         "platform": "HackerOne",
