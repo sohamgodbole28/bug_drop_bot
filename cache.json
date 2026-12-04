@@ -11069,7 +11069,7 @@
         "url": "https://hackerone.com/northerntechhq",
         "posted_at": "2025-01-30T21:05:42.999Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_vercel-open-source": {
         "platform": "HackerOne",
@@ -11237,6 +11237,14 @@
         "url": "https://hackerone.com/anthropic-model-safety",
         "posted_at": "2026-06-17T20:32:55.197Z",
         "bounty_info": "📋 VDP (Points Only)",
+        "metrics": "State: open"
+    },
+    "h1_spacexsi": {
+        "platform": "HackerOne",
+        "name": "X / xAI",
+        "url": "https://hackerone.com/spacexsi",
+        "posted_at": "2014-05-28T19:28:58.772Z",
+        "bounty_info": "💰 BBP (Paid Bounty)",
         "metrics": "State: open"
     }
 }
