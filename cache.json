@@ -1093,7 +1093,7 @@
         "url": "https://bugcrowd.com/engagements/balsamiq",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 4"
+        "metrics": "In-Scope Assets: 6"
     },
     "bugcrowd_https://bugcrowd.com/engagements/barracuda": {
         "platform": "Bugcrowd",
@@ -1861,7 +1861,7 @@
         "url": "https://bugcrowd.com/engagements/dickssportinggoods",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 12"
+        "metrics": "In-Scope Assets: 17"
     },
     "bugcrowd_https://bugcrowd.com/engagements/digitalrose": {
         "platform": "Bugcrowd",
@@ -7221,7 +7221,7 @@
         "url": "https://hackerone.com/insightly",
         "posted_at": "2020-04-06T16:30:24.573Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_inspectorio": {
         "platform": "HackerOne",
@@ -9157,7 +9157,7 @@
         "url": "https://hackerone.com/stellar",
         "posted_at": "2017-05-02T16:34:06.667Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_streak_com": {
         "platform": "HackerOne",
@@ -11189,7 +11189,7 @@
         "url": "https://bugcrowd.com/engagements/nord-security-mbb",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 40"
+        "metrics": "In-Scope Assets: 42"
     },
     "h1_gcash_vdp": {
         "platform": "HackerOne",
