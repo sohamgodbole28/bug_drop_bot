@@ -2597,7 +2597,7 @@
         "url": "https://bugcrowd.com/engagements/kantega",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 7"
+        "metrics": "In-Scope Assets: 4"
     },
     "bugcrowd_https://bugcrowd.com/engagements/keepersecurity": {
         "platform": "Bugcrowd",
@@ -2885,7 +2885,7 @@
         "url": "https://bugcrowd.com/engagements/majidalfuttaim-loyalty",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 40"
+        "metrics": "In-Scope Assets: 41"
     },
     "bugcrowd_https://bugcrowd.com/engagements/mallofemirates": {
         "platform": "Bugcrowd",
@@ -2893,7 +2893,7 @@
         "url": "https://bugcrowd.com/engagements/mallofemirates",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 19"
+        "metrics": "In-Scope Assets: 18"
     },
     "bugcrowd_https://bugcrowd.com/engagements/marketplaceexpert": {
         "platform": "Bugcrowd",
@@ -10325,7 +10325,7 @@
         "url": "https://hackerone.com/omise",
         "posted_at": "2017-06-06T19:53:40.768Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: paused"
+        "metrics": "State: open"
     },
     "h1_wink_jq3al": {
         "platform": "HackerOne",
