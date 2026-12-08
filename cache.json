@@ -7053,7 +7053,7 @@
         "url": "https://hackerone.com/hex",
         "posted_at": "2025-01-22T21:34:29.038Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_hexagon_vdp": {
         "platform": "HackerOne",
@@ -7573,7 +7573,7 @@
         "url": "https://hackerone.com/lemlist",
         "posted_at": "2019-10-08T15:46:02.323Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: paused"
+        "metrics": "State: open"
     },
     "intigriti_https://app.intigriti.com/researcher/programs/liferay/liferay-vdp/detail": {
         "platform": "Intigriti",
