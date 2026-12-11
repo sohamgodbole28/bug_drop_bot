@@ -805,7 +805,7 @@
         "url": "https://bugcrowd.com/engagements/abinbev-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 359"
+        "metrics": "In-Scope Assets: 358"
     },
     "bugcrowd_https://bugcrowd.com/engagements/abmc-vdp": {
         "platform": "Bugcrowd",
@@ -2509,7 +2509,7 @@
         "url": "https://bugcrowd.com/engagements/internetbrands-public",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 24"
+        "metrics": "In-Scope Assets: 23"
     },
     "bugcrowd_https://bugcrowd.com/engagements/interwell-health-vdp-pro": {
         "platform": "Bugcrowd",
@@ -7317,7 +7317,7 @@
         "url": "https://hackerone.com/itau_unibanco",
         "posted_at": "2024-07-23T18:30:51.067Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "intigriti_https://app.intigriti.com/researcher/programs/ivoai/ivovulnerabilitydisclosureprogram/detail": {
         "platform": "Intigriti",
