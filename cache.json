@@ -293,7 +293,7 @@
         "url": "https://hackerone.com/informatica",
         "posted_at": "2014-11-20T23:29:01.480Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_snapchat": {
         "platform": "HackerOne",
@@ -781,7 +781,7 @@
         "url": "https://hackerone.com/phpbb",
         "posted_at": "2018-12-19T22:59:03.785Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_dyson": {
         "platform": "HackerOne",
@@ -1221,7 +1221,7 @@
         "url": "https://bugcrowd.com/engagements/blm-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 2"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/blockchain-dot-com": {
         "platform": "Bugcrowd",
@@ -1901,7 +1901,7 @@
         "url": "https://bugcrowd.com/engagements/doi-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 4"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/dol-vdp": {
         "platform": "Bugcrowd",
@@ -2221,7 +2221,7 @@
         "url": "https://bugcrowd.com/engagements/ftc-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 14"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/fws-vdp": {
         "platform": "Bugcrowd",
@@ -2229,7 +2229,7 @@
         "url": "https://bugcrowd.com/engagements/fws-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 2"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/gamingcorps-vdp-pro": {
         "platform": "Bugcrowd",
@@ -3325,7 +3325,7 @@
         "url": "https://bugcrowd.com/engagements/onrr-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 2"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/onward-software-solutions-inc": {
         "platform": "Bugcrowd",
@@ -4669,7 +4669,7 @@
         "url": "https://bugcrowd.com/engagements/usbr-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 3"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/usda-vdp": {
         "platform": "Bugcrowd",
@@ -4701,7 +4701,7 @@
         "url": "https://bugcrowd.com/engagements/usgs-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 24"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/usitc-vdp": {
         "platform": "Bugcrowd",
@@ -5669,7 +5669,7 @@
         "url": "https://hackerone.com/brave",
         "posted_at": "2016-10-11T20:37:03.644Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: paused"
+        "metrics": "State: open"
     },
     "h1_braze_inc": {
         "platform": "HackerOne",
@@ -6549,7 +6549,7 @@
         "url": "https://hackerone.com/enjin",
         "posted_at": "2016-12-09T18:54:46.832Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_epicgames": {
         "platform": "HackerOne",
@@ -10597,7 +10597,7 @@
         "url": "https://hackerone.com/gocardless_bbp",
         "posted_at": "2019-07-15T12:34:08.501Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_raivo": {
         "platform": "HackerOne",
