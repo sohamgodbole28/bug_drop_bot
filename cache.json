@@ -485,7 +485,7 @@
         "url": "https://hackerone.com/matomo",
         "posted_at": "2018-09-26T10:37:06.178Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_badoo": {
         "platform": "HackerOne",
@@ -3229,7 +3229,7 @@
         "url": "https://bugcrowd.com/engagements/nps-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 4"
+        "metrics": "In-Scope Assets: 1"
     },
     "bugcrowd_https://bugcrowd.com/engagements/nsf-vdp": {
         "platform": "Bugcrowd",
@@ -6013,7 +6013,7 @@
         "url": "https://hackerone.com/coupang_tw",
         "posted_at": "2026-03-16T04:27:34.379Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "intigriti_https://app.intigriti.com/researcher/programs/coveo/coveopublicbugbounty/detail": {
         "platform": "Intigriti",
@@ -6765,7 +6765,7 @@
         "url": "https://hackerone.com/fifth_third_bank_vdp",
         "posted_at": "2022-09-20T14:48:14.316Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_figma": {
         "platform": "HackerOne",
@@ -10893,7 +10893,7 @@
         "url": "https://hackerone.com/freshworks",
         "posted_at": "2020-11-18T15:34:18.816Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_trafficfactory": {
         "platform": "HackerOne",
@@ -11246,5 +11246,13 @@
         "posted_at": "2014-05-28T19:28:58.772Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
         "metrics": "State: open"
+    },
+    "bugcrowd_https://bugcrowd.com/engagements/capableforconfluence-market": {
+        "platform": "Bugcrowd",
+        "name": "capableforconfluence-market",
+        "url": "https://bugcrowd.com/engagements/capableforconfluence-market",
+        "posted_at": "N/A",
+        "bounty_info": "💰 BBP (Paid Bounty)",
+        "metrics": "In-Scope Assets: 15"
     }
 }
