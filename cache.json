@@ -805,7 +805,7 @@
         "url": "https://bugcrowd.com/engagements/abinbev-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 358"
+        "metrics": "In-Scope Assets: 336"
     },
     "bugcrowd_https://bugcrowd.com/engagements/abmc-vdp": {
         "platform": "Bugcrowd",
@@ -1517,7 +1517,7 @@
         "url": "https://bugcrowd.com/engagements/cisconetworking",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 12"
+        "metrics": "In-Scope Assets: 11"
     },
     "bugcrowd_https://bugcrowd.com/engagements/ciscosecurity": {
         "platform": "Bugcrowd",
@@ -2013,7 +2013,7 @@
         "url": "https://bugcrowd.com/engagements/epa-vdp",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 10"
+        "metrics": "In-Scope Assets: 9"
     },
     "bugcrowd_https://bugcrowd.com/engagements/epam-mbb-og": {
         "platform": "Bugcrowd",
@@ -2957,7 +2957,7 @@
         "url": "https://bugcrowd.com/engagements/mattermost-mbb-public",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 17"
+        "metrics": "In-Scope Assets: 16"
     },
     "bugcrowd_https://bugcrowd.com/engagements/mcc-vdp": {
         "platform": "Bugcrowd",
@@ -4389,7 +4389,7 @@
         "url": "https://bugcrowd.com/engagements/thefork-mbb-og",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 17"
+        "metrics": "In-Scope Assets: 13"
     },
     "bugcrowd_https://bugcrowd.com/engagements/thetradedesk-mbb": {
         "platform": "Bugcrowd",
@@ -6733,7 +6733,7 @@
         "url": "https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 63"
+        "metrics": "In-Scope Assets: 33"
     },
     "h1_ferrero": {
         "platform": "HackerOne",
@@ -9061,7 +9061,7 @@
         "url": "https://hackerone.com/solidus",
         "posted_at": "2019-06-12T23:04:29.004Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_sony": {
         "platform": "HackerOne",
