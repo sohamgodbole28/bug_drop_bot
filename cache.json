@@ -2861,7 +2861,7 @@
         "url": "https://bugcrowd.com/engagements/maffashion",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 13"
+        "metrics": "In-Scope Assets: 9"
     },
     "bugcrowd_https://bugcrowd.com/engagements/magic-apps": {
         "platform": "Bugcrowd",
@@ -6685,7 +6685,7 @@
         "url": "https://yeswehack.com/programs/ezviz-bug-bounty-program",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 13"
+        "metrics": "In-Scope Assets: 21"
     },
     "h1_fanduel": {
         "platform": "HackerOne",
