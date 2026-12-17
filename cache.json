@@ -6925,7 +6925,7 @@
         "url": "https://hackerone.com/godaddy-vdp",
         "posted_at": "2021-11-02T19:46:58.721Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_gogo_vdp": {
         "platform": "HackerOne",
@@ -9725,7 +9725,7 @@
         "url": "https://hackerone.com/vectra_ai_vdp",
         "posted_at": "2023-10-31T16:37:24.488Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_veeam": {
         "platform": "HackerOne",
