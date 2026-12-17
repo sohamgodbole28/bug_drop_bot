@@ -1261,7 +1261,7 @@
         "url": "https://bugcrowd.com/engagements/bnz",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 3"
+        "metrics": "In-Scope Assets: 5"
     },
     "bugcrowd_https://bugcrowd.com/engagements/boja": {
         "platform": "Bugcrowd",
@@ -3037,7 +3037,7 @@
         "url": "https://bugcrowd.com/engagements/monash-mbb",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 48"
+        "metrics": "In-Scope Assets: 73"
     },
     "bugcrowd_https://bugcrowd.com/engagements/moneytreekkog": {
         "platform": "Bugcrowd",
