@@ -8661,7 +8661,7 @@
         "url": "https://hackerone.com/reddit",
         "posted_at": "2019-01-17T18:49:50.347Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_redis-vdp": {
         "platform": "HackerOne",
