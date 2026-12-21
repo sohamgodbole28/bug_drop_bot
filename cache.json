@@ -253,7 +253,7 @@
         "url": "https://hackerone.com/uber",
         "posted_at": "2014-12-12T18:55:00.080Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_wordpoints": {
         "platform": "HackerOne",
@@ -1573,7 +1573,7 @@
         "url": "https://bugcrowd.com/engagements/cms-bbpublic",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 10"
+        "metrics": "In-Scope Assets: 11"
     },
     "bugcrowd_https://bugcrowd.com/engagements/cms-vdp": {
         "platform": "Bugcrowd",
@@ -1861,7 +1861,7 @@
         "url": "https://bugcrowd.com/engagements/dickssportinggoods",
         "posted_at": "N/A",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "In-Scope Assets: 17"
+        "metrics": "In-Scope Assets: 12"
     },
     "bugcrowd_https://bugcrowd.com/engagements/digitalrose": {
         "platform": "Bugcrowd",
@@ -5669,7 +5669,7 @@
         "url": "https://hackerone.com/brave",
         "posted_at": "2016-10-11T20:37:03.644Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: paused"
+        "metrics": "State: open"
     },
     "h1_braze_inc": {
         "platform": "HackerOne",
@@ -7309,7 +7309,7 @@
         "url": "https://hackerone.com/ion",
         "posted_at": "2024-05-15T13:14:01.277Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_itau_unibanco": {
         "platform": "HackerOne",
@@ -7453,7 +7453,7 @@
         "url": "https://hackerone.com/klarna",
         "posted_at": "2024-05-13T13:05:30.131Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_koho": {
         "platform": "HackerOne",
