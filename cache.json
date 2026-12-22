@@ -2205,7 +2205,7 @@
         "url": "https://bugcrowd.com/engagements/freedomofpress",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 3"
+        "metrics": "In-Scope Assets: 4"
     },
     "bugcrowd_https://bugcrowd.com/engagements/frtib-vdp": {
         "platform": "Bugcrowd",
@@ -10125,7 +10125,7 @@
         "url": "https://hackerone.com/zebra_vdp",
         "posted_at": "2021-05-05T18:57:25.415Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "yeswehack_https://yeswehack.com/programs/zecible-public-bug-bounty-program": {
         "platform": "YesWeHack",
