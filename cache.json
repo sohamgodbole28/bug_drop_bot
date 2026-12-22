@@ -6693,7 +6693,7 @@
         "url": "https://hackerone.com/fanduel",
         "posted_at": "2018-11-06T14:34:57.132Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_fanduel-vdp": {
         "platform": "HackerOne",
@@ -6701,7 +6701,7 @@
         "url": "https://hackerone.com/fanduel-vdp",
         "posted_at": "2024-04-01T23:34:49.982Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_faraday_inc": {
         "platform": "HackerOne",
