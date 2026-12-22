@@ -9949,7 +9949,7 @@
         "url": "https://hackerone.com/weblate",
         "posted_at": "2017-04-09T23:27:35.196Z",
         "bounty_info": "📋 VDP (Points Only)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_wellhive": {
         "platform": "HackerOne",
@@ -11254,5 +11254,13 @@
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
         "metrics": "In-Scope Assets: 15"
+    },
+    "bugcrowd_https://bugcrowd.com/engagements/skinclub-public": {
+        "platform": "Bugcrowd",
+        "name": "skinclub-public",
+        "url": "https://bugcrowd.com/engagements/skinclub-public",
+        "posted_at": "N/A",
+        "bounty_info": "💰 BBP (Paid Bounty)",
+        "metrics": "In-Scope Assets: 5"
     }
 }
