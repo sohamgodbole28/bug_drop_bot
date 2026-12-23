@@ -109,7 +109,7 @@
         "url": "https://hackerone.com/slack",
         "posted_at": "2014-02-28T18:05:03.940Z",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "State: open"
+        "metrics": "State: paused"
     },
     "h1_tinder": {
         "platform": "HackerOne",
@@ -3405,7 +3405,7 @@
         "url": "https://bugcrowd.com/engagements/optus-mbb-og",
         "posted_at": "N/A",
         "bounty_info": "💰 BBP (Paid Bounty)",
-        "metrics": "In-Scope Assets: 168"
+        "metrics": "In-Scope Assets: 32"
     },
     "bugcrowd_https://bugcrowd.com/engagements/optus-vdp-pro": {
         "platform": "Bugcrowd",
